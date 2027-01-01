@@ -1,0 +1,9 @@
+# Build artifacts
+*.o
+*.so
+*.dylib
+*.exe
+build/
+__pycache__/
+*.pyc
+.DS_Store
